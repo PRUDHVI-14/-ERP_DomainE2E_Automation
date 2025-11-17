@@ -1,0 +1,1193 @@
+[38;5;112m[Appium][0m Welcome to Appium v3.1.1
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { address: [32m'127.0.0.1'[39m }
+[38;5;112m[Appium][0m The autodetected Appium home path: C:\Users\User\.appium
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Attempting to load driver windows...
+[38;5;112m[Appium][0m Requiring driver at C:\Users\User\.appium\node_modules\appium-windows-driver\build\index.js
+[38;5;112m[Appium][0m WindowsDriver has been successfully loaded in 0.138s
+[38;5;112m[Appium][0m Requiring driver at C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\build\index.js
+[38;5;112m[Appium][0m AndroidUiautomator2Driver has been successfully loaded in 1.344s
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://127.0.0.1:4723
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@6.1.1 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m   - windows@5.0.7 (automationName 'Windows')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m Request idempotency key: 764a150a-1c62-47fa-8f69-fd7d6e7d9213
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session[39m [90m{"capabilities":{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"Windows","appium:deviceName":"WindowsPC","appium:newCommandTimeout":300,"appium:app":"C:\\Program Files\\brm-app\\brm-app.exe","platformName":"windows"}}}[39m
+[38;5;48m[AppiumDriver@712f][0m Calling AppiumDriver.createSession() with args: [{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"Windows","appium:deviceName":"WindowsPC","appium:newCommandTimeout":300,"appium:app":"C:\\Program Files\\brm-app\\brm-app.exe","platformName":"windows"}},{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"Windows","appium:deviceName":"WindowsPC","appium:newCommandTimeout":300,"appium:app":"C:\\Program Files\\brm-app\\brm-app.exe","platformName":"windows"}},{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"Windows","appium:deviceName":"WindowsPC","appium:newCommandTimeout":300,"appium:app":"C:\\Program Files\\brm-app\\brm-app.exe","platformName":"windows"}}]
+[38;5;48m[AppiumDriver@712f][0m Event 'newSessionRequested' logged at 1763275872376 (12:21:12 GMT+0530 (India Standard Time))
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'Windows' and platformName 'windows'
+[38;5;112m[Appium][0m The 'windows' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\User\.appium\node_modules\appium-windows-driver
+[38;5;112m[Appium][0m Requiring driver at C:\Users\User\.appium\node_modules\appium-windows-driver\build\index.js
+[38;5;48m[AppiumDriver@712f][0m Appium v3.1.1 creating new WindowsDriver (v5.0.7) session
+[38;5;48m[AppiumDriver@712f][0m Checking BaseDriver versions for Appium and WindowsDriver
+[38;5;48m[AppiumDriver@712f][0m Appium's BaseDriver version is 10.1.1
+[38;5;48m[AppiumDriver@712f][0m WindowsDriver's BaseDriver version is 10.1.1
+[38;5;90m[WindowsDriver@e5a8][0m 
+[38;5;90m[WindowsDriver@e5a8][0m Creating session with W3C capabilities: {
+  "alwaysMatch": {
+    "platformName": "windows",
+    "appium:automationName": "Windows",
+    "appium:deviceName": "WindowsPC",
+    "appium:newCommandTimeout": 300,
+    "appium:app": "C:\\Program Files\\brm-app\\brm-app.exe"
+  },
+  "firstMatch": [
+    {}
+  ]
+}
+[38;5;90m[WindowsDriver@e5a8][0m The following provided capabilities were not recognized by this driver:
+[38;5;90m[WindowsDriver@e5a8][0m   deviceName
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Session created with session id: 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Spawning 'C:\Program Files (x86)\Windows Application Driver\WinAppDriver.exe' with args: ["4724/wd/hub"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m WADProxy options: {"server":"127.0.0.1","port":4724,"base":"/wd/hub","scheme":"http","reqBasePath":"","sessionId":null,"timeout":240000}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/status' to command name 'getStatus'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [GET /status] to [GET http://127.0.0.1:4724/wd/hub/status] with no body
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m connect ECONNREFUSED 127.0.0.1:4724
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 楗摮睯⁳灁汰捩瑡潩⁮牄癩牥䈠瑥⁡楬瑳湥湩⁧潦⁲敲畱獥獴愠㩴栠瑴㩰⼯㈱⸷⸰⸰㨱㜴㐲眯⽤畨ൢ倊敲獳䔠呎剅琠⁯硥瑩മ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/status' to command name 'getStatus'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [GET /status] to [GET http://127.0.0.1:4724/wd/hub/status] with no body
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍䕇⁔眯⽤畨⽢瑳瑡獵䠠呔⽐⸱റ਍捁散瑰›灡汰捩瑡潩⽮獪湯‬⼪പ਍捁散瑰䔭据摯湩㩧朠楺Ɒ挠浯牰獥ⱳ搠晥慬整‬牢഍䌊湯敮瑣潩㩮欠敥⵰污癩൥਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍ഊ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"build":{"revision":"0","time":"--/--/--","version":"0"},"os":{"arch":"x86","name":"windows","version":""}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Starting WinAppDriver session. Will timeout in '20000' ms.
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session' to command name 'createSession'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session] to [POST http://127.0.0.1:4724/wd/hub/session] with body: {"desiredCapabilities":{"platformName":"windows","automationName":"Windows","deviceName":"WindowsPC","newCommandTimeout":300,"app":"C:\\Program Files\\brm-app\\brm-app.exe"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱സ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻畢汩≤笺爢癥獩潩≮∺∰∬楴敭㨢ⴢ⼭ⴭ⴯∭∬敶獲潩≮∺∰ⱽ漢≳笺愢捲≨∺㡸∶∬慮敭㨢眢湩潤獷Ⱒ瘢牥楳湯㨢∢絽਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯䠠呔⽐⸱റ਍捁散瑰›灡汰捩瑡潩⽮獪湯‬⼪പ਍捁散瑰䔭据摯湩㩧朠楺Ɒ挠浯牰獥ⱳ搠晥慬整‬牢഍䌊湯敮瑣潩㩮欠敥⵰污癩൥਍潃瑮湥⵴敌杮桴›㜱ഴ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊搢獥物摥慃慰楢楬楴獥㨢≻汰瑡潦浲慎敭㨢眢湩潤獷Ⱒ愢瑵浯瑡潩乮浡≥∺楗摮睯≳∬敤楶散慎敭㨢圢湩潤獷䍐Ⱒ渢睥潃浭湡呤浩潥瑵㨢〳ⰰ愢灰㨢䌢尺停潲牧浡䘠汩獥屜牢⵭灡屰扜浲愭灰攮數索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 敓獳潩䵮湡条牥ⴠ䌠敲瑡湩⁧敳獳潩⁮潦⁲㩃停潲牧浡䘠汩獥扜浲愭灰扜浲愭灰攮數਍敓獳潩䵮湡条牥ⴠ圠湩灁䑰楲敶⁲畳捣敥敤⁤潬摡湩⁧楍慴牂歯牥਍敓獳潩䵮湡条牥ⴠ䄠灰楬慣楴湯氠畡据敨൤匊獥楳湯慍慮敧⁲‭敓獳潩⁮畳捣獥晳汵祬挠敲瑡摥›䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱਍呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㈱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺愢灰㨢䌢尺停潲牧浡䘠汩獥屜牢⵭灡屰扜浲愭灰攮數索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"app":"C:\\Program Files\\brm-app\\brm-app.exe"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Determined the downstream protocol as 'MJSONWP'
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m New WindowsDriver session created successfully, session 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e added to master session list
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m Event 'newSessionStarted' logged at 1763275882643 (12:21:22 GMT+0530 (India Standard Time))
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Cached the protocol value 'W3C' for the new session 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.createSession() result: {"capabilities":{"platformName":"windows","automationName":"Windows","deviceName":"WindowsPC","newCommandTimeout":300,"app":"C:\\Program Files\\brm-app\\brm-app.exe"}}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session [39m[32m200[39m [90m10277 ms - 228[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m37 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"r","value":["r"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"r","value":["r"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≲∬慶畬≥嬺爢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m660 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m22 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"m","value":["m"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"m","value":["m"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≭∬慶畬≥嬺洢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m47 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m25 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"g","value":["g"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"g","value":["g"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≧∬慶畬≥嬺朢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m46 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m22 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"y","value":["y"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"y","value":["y"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≹∬慶畬≥嬺礢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m49 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m23 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"a","value":["a"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"a","value":["a"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≡∬慶畬≥嬺愢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m47 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m21 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"n","value":["n"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"n","value":["n"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≮∬慶畬≥嬺渢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m49 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m21 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"t","value":["t"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"t","value":["t"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≴∬慶畬≥嬺琢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m48 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m17 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"r","value":["r"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"r","value":["r"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≲∬慶畬≥嬺爢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m40 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"username","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","username","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"username"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺獵牥慮敭索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-51"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-51","ELEMENT":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m18 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value[39m [90m{"text":"a","value":["a"],"id":"42.854908.4.-51"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-51/value] with body: {"text":"a","value":["a"],"id":"42.854908.4.-51"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼱慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≡∬慶畬≥嬺愢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮ㄵ索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-51/value [39m[32m200[39m [90m53 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m24 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"r","value":["r"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"r","value":["r"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≲∬慶畬≥嬺爢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m64 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m22 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"m","value":["m"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"m","value":["m"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≭∬慶畬≥嬺洢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m49 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍ഊ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m24 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"g","value":["g"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"g","value":["g"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≧∬慶畬≥嬺朢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m50 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m22 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"y","value":["y"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"y","value":["y"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≹∬慶畬≥嬺礢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m48 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m22 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"@","value":["@"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"@","value":["@"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺≀∬慶畬≥嬺䀢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m83 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m27 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"9","value":["9"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"9","value":["9"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺∹∬慶畬≥嬺㤢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m45 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m26 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"9","value":["9"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"9","value":["9"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺∹∬慶畬≥嬺㤢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m44 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m20 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"9","value":["9"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"9","value":["9"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺∹∬慶畬≥嬺㤢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m52 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"password","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","password","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"password"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഷ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺慰獳潷摲索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㐵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-54"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-54","ELEMENT":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m20 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value[39m [90m{"text":"9","value":["9"],"id":"42.854908.4.-54"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value' to command name 'setValue'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-54/value] with body: {"text":"9","value":["9"],"id":"42.854908.4.-54"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼴慶畬⁥呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ഹ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊琢硥≴∺∹∬慶畬≥嬺㤢崢∬摩㨢㐢⸲㔸㤴㠰㐮⴮㐵索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-54/value [39m[32m200[39m [90m50 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"loginButton","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","loginButton","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"loginButton"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㔠ര਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺潬楧䉮瑵潴≮ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱റ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㜵索ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-57"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-57","ELEMENT":"42.854908.4.-57"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m26 ms - 95[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-57/click[39m [90m{"id":"42.854908.4.-57"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-57/click' to command name 'click'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-57/click] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-57/click] with body: {"id":"42.854908.4.-57"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴㔭⼷汣捩⁫呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㈠ഴ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊椢≤∺㈴㠮㐵〹⸸⸴㔭∷ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-57/click [39m[32m200[39m [90m32 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"Invoices","using":"name"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["name","Invoices","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"name","value":"Invoices"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㌠വ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢渢浡≥∬慶畬≥∺湉潶捩獥索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱ല਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㈱∵絽਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-125"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-125","ELEMENT":"42.854908.4.-125"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m37 ms - 97[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-125/click[39m [90m{"id":"42.854908.4.-125"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-125/click' to command name 'click'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-125/click] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-125/click] with body: {"id":"42.854908.4.-125"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴ㄭ㔲振楬正䠠呔⽐⸱റ਍捁散瑰›灡汰捩瑡潩⽮獪湯‬⼪പ਍捁散瑰䔭据摯湩㩧朠楺Ɒ挠浯牰獥ⱳ搠晥慬整‬牢഍䌊湯敮瑣潩㩮欠敥⵰污癩൥਍潃瑮湥⵴敌杮桴›㔲഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳㭮挠慨獲瑥甽晴㠭഍䠊獯㩴ㄠ㜲〮〮ㄮ㐺㈷ഴ਍獕牥䄭敧瑮›灡楰浵഍ഊ਍≻摩㨢㐢⸲㔸㤴㠰㐮⴮㈱∵ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-125/click [39m[32m200[39m [90m12 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"refreshInvoices","using":"accessibility id"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["accessibility id","refreshInvoices","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"accessibility id","value":"refreshInvoices"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㔠ഴ਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢愢捣獥楳楢楬祴椠≤∬慶畬≥∺敲牦獥䥨癮楯散≳ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱ല਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮㜱∵絽਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-175"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-175","ELEMENT":"42.854908.4.-175"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m27 ms - 97[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-175/click[39m [90m{"id":"42.854908.4.-175"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-175/click' to command name 'click'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-175/click] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-175/click] with body: {"id":"42.854908.4.-175"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⽴㈴㠮㐵〹⸸⸴ㄭ㔷振楬正䠠呔⽐⸱റ਍捁散瑰›灡汰捩瑡潩⽮獪湯‬⼪പ਍捁散瑰䔭据摯湩㩧朠楺Ɒ挠浯牰獥ⱳ搠晥慬整‬牢഍䌊湯敮瑣潩㩮欠敥⵰污癩൥਍潃瑮湥⵴敌杮桴›㔲഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳㭮挠慨獲瑥甽晴㠭഍䠊獯㩴ㄠ㜲〮〮ㄮ㐺㈷ഴ਍獕牥䄭敧瑮›灡楰浵഍ഊ਍≻摩㨢㐢⸲㔸㤴㠰㐮⴮㜱∵ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-175/click [39m[32m200[39m [90m14 ms - 14[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element[39m [90m{"value":"INVOICE_00017","using":"name"}[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.findElement() with args: ["name","INVOICE_00017","45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Valid locator strategies for this request: xpath, id, name, tag name, class name, accessibility id
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/element' to command name 'findElement'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [POST /element] to [POST http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element] with body: {"using":"name","value":"INVOICE_00017"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍佐呓⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ⼰汥浥湥⁴呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮䰭湥瑧㩨㐠ര਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍笊產楳杮㨢渢浡≥∬慶畬≥∺义佖䍉彅〰㄰∷ൽ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›〱ല਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯഍ഊ਍≻敳獳潩䥮≤∺䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱Ⱒ猢慴畴≳〺∬慶畬≥笺䔢䕌䕍呎㨢㐢⸲㔸㤴㠰㐮⴮〵∹絽਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":{"ELEMENT":"42.854908.4.-509"}}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"42.854908.4.-509","ELEMENT":"42.854908.4.-509"}
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- POST /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element [39m[32m200[39m [90m79 ms - 97[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-509/text[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Matched '/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-509/text' to command name 'getText'
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [GET /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-509/text] to [GET http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10/element/42.854908.4.-509/text] with no body
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍䕇⁔眯⽤畨⽢敳獳潩⽮䌵䘳㐶㌲㤭㜵ⴴ䌴㍆䈭㡄ⴸㄷ䌵㄰〲䕃〱支敬敭瑮㐯⸲㔸㤴㠰㐮⴮〵⼹整瑸䠠呔⽐⸱റ਍捁散瑰›灡汰捩瑡潩⽮獪湯‬⼪പ਍捁散瑰䔭据摯湩㩧朠楺Ɒ挠浯牰獥ⱳ搠晥慬整‬牢഍䌊湯敮瑣潩㩮欠敥⵰污癩൥਍潃瑮湥⵴祔数›灡汰捩瑡潩⽮獪湯※档牡敳㵴瑵ⵦസ਍潈瑳›㈱⸷⸰⸰㨱㜴㐲഍唊敳⵲杁湥㩴愠灰畩൭਍഍ഊ
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㜸഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢ⰰ瘢污敵㨢䤢噎䥏䕃た〰㜱索਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0,"value":"INVOICE_00017"}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Replacing sessionId 5C3F6423-9574-4CF3-BD88-715C0120CE10 with 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- GET /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e/element/42.854908.4.-509/text [39m[32m200[39m [90m11 ms - 25[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e[39m [90m[39m
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Calling AppiumDriver.deleteSession() with args: ["45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e"]
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m Event 'quitSessionRequested' logged at 1763275898034 (12:21:38 GMT+0530 (India Standard Time))
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m Removing session 45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e from our master session list
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Deleting WinAppDriver session
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Deleting WinAppDriver server session
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Proxying [DELETE /] to [DELETE http://127.0.0.1:4724/wd/hub/session/5C3F6423-9574-4CF3-BD88-715C0120CE10] with no body
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m ਍਍㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽㴽਍䕄䕌䕔⼠摷栯扵猯獥楳湯㔯㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ‰呈偔ㄯㄮ഍䄊捣灥㩴愠灰楬慣楴湯樯潳Ɱ⨠⨯഍䄊捣灥⵴湅潣楤杮›穧灩‬潣灭敲獳‬敤汦瑡ⱥ戠൲਍潃湮捥楴湯›敫灥愭楬敶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳㭮挠慨獲瑥甽晴㠭഍䠊獯㩴ㄠ㜲〮〮ㄮ㐺㈷ഴ਍獕牥䄭敧瑮›灡楰浵഍ഊ਍਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m 呈偔ㄯㄮ㈠〰传ോ਍潃瑮湥⵴敌杮桴›㌶഍䌊湯整瑮吭灹㩥愠灰楬慣楴湯樯潳൮਍഍笊猢獥楳湯摉㨢㔢㍃㙆㈴ⴳ㔹㐷㐭䙃ⴳ䑂㠸㜭㔱ぃ㈱䌰ㅅ∰∬瑳瑡獵㨢細਍
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m Got response with status 200: {"sessionId":"5C3F6423-9574-4CF3-BD88-715C0120CE10","status":0}
+[38;5;165m[45fe4f23][0m[38;5;90m[WindowsDriver@e5a8][0m WinAppDriver exited with code null, signal SIGTERM
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m Event 'quitSessionFinished' logged at 1763275898092 (12:21:38 GMT+0530 (India Standard Time))
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m Received response: null
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m But deleting session, so not returning
+[38;5;165m[45fe4f23][0m[38;5;48m[AppiumDriver@712f][0m Responding to client with driver.deleteSession() result: null
+[38;5;165m[45fe4f23][0m[38;5;86m[HTTP][0m [37m<-- DELETE /session/45fe4f23-eb0a-465c-bf8c-ac7888d4ec0e [39m[32m200[39m [90m60 ms - 14[39m [90m[39m
+[38;5;86m[HTTP][0m Request idempotency key: c0888047-618b-4127-abf0-a6225c9f2f6a
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session[39m [90m{"capabilities":{"firstMatch":[{}],"alwaysMatch":{"appium:appPackage":"com.acoe.logistics_app","appium:noReset":true,"appium:deviceName":"emulator-5554","appium:appActivity":"com.acoe.logistics_app.MainActivity","platformName":"ANDROID","appium:automationName":"UiAutomator2","appium:forceAppLaunch":true}}}[39m
+[38;5;48m[AppiumDriver@712f][0m Calling AppiumDriver.createSession() with args: [{"firstMatch":[{}],"alwaysMatch":{"appium:appPackage":"com.acoe.logistics_app","appium:noReset":true,"appium:deviceName":"emulator-5554","appium:appActivity":"com.acoe.logistics_app.MainActivity","platformName":"ANDROID","appium:automationName":"UiAutomator2","appium:forceAppLaunch":true}},{"firstMatch":[{}],"alwaysMatch":{"appium:appPackage":"com.acoe.logistics_app","appium:noReset":true,"appium:deviceName":"emulator-5554","appium:appActivity":"com.acoe.logistics_app.MainActivity","platformName":"ANDROID","appium:automationName":"UiAutomator2","appium:forceAppLaunch":true}},{"firstMatch":[{}],"alwaysMatch":{"appium:appPackage":"com.acoe.logistics_app","appium:noReset":true,"appium:deviceName":"emulator-5554","appium:appActivity":"com.acoe.logistics_app.MainActivity","platformName":"ANDROID","appium:automationName":"UiAutomator2","appium:forceAppLaunch":true}}]
+[38;5;48m[AppiumDriver@712f][0m Event 'newSessionRequested' logged at 1763275898290 (12:21:38 GMT+0530 (India Standard Time))
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'ANDROID'
+[38;5;112m[Appium][0m The 'uiautomator2' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at C:\Users\User\.appium\node_modules\appium-uiautomator2-driver
+[38;5;112m[Appium][0m Requiring driver at C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\build\index.js
+[38;5;48m[AppiumDriver@712f][0m Appium v3.1.1 creating new AndroidUiautomator2Driver (v6.1.1) session
+[38;5;48m[AppiumDriver@712f][0m Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+[38;5;48m[AppiumDriver@712f][0m Appium's BaseDriver version is 10.1.1
+[38;5;48m[AppiumDriver@712f][0m AndroidUiautomator2Driver's BaseDriver version is 10.1.0
+[38;5;-107m[AndroidUiautomator2Driver@a70b][0m 
+[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Creating session with W3C capabilities: {
+  "alwaysMatch": {
+    "platformName": "ANDROID",
+    "appium:appPackage": "com.acoe.logistics_app",
+    "appium:noReset": true,
+    "appium:deviceName": "emulator-5554",
+    "appium:appActivity": "com.acoe.logistics_app.MainActivity",
+    "appium:automationName": "UiAutomator2",
+    "appium:forceAppLaunch": true
+  },
+  "firstMatch": [
+    {}
+  ]
+}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Session created with session id: 29206a86-24d4-48bb-8f24-11b42dbe09f2
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Found 3 'build-tools' folders under 'C:\Users\User\AppData\Local\Android\Sdk' (newest first):
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m     C:\Users\User\AppData\Local\Android\Sdk\build-tools\36.1.0-rc1
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m     C:\Users\User\AppData\Local\Android\Sdk\build-tools\36.0.0
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m     C:\Users\User\AppData\Local\Android\Sdk\build-tools\35.0.0
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 start-server'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Retrieving device list
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Trying to find connected Android devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Connected devices: [{"udid":"emulator-5554","state":"device"}]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Using device: emulator-5554
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Using 'adb.exe' from 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 start-server'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Setting device id to emulator-5554
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Starting 'com.acoe.logistics_app' directly on the device
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell getprop ro.build.version.sdk'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Current device property 'ro.build.version.sdk': 36
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting device platform version
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell getprop ro.build.version.release'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Current device property 'ro.build.version.release': 16
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Device API level: 36
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Relaxing hidden api policy
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell 'settings put global hidden_api_policy_pre_p_apps 1;settings put global hidden_api_policy_p_apps 1;settings put global hidden_api_policy 1''
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 wait-for-device'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell echo ping'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Pushing settings apk to the device...
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting package info for 'io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys package io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Using 'aapt2.exe' from 'C:\Users\User\AppData\Local\Android\Sdk\build-tools\36.1.0-rc1\aapt2.exe'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reading package manifest: ''C:\Users\User\AppData\Local\Android\Sdk\build-tools\36.1.0-rc1\aapt2.exe' dump badging 'C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\node_modules\io.appium.settings\apks\settings_apk-debug.apk''
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m The version name of the installed 'io.appium.settings' is greater or equal to the application version name ('7.0.1' >= '7.0.1')
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m There is no need to install/upgrade 'C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\node_modules\io.appium.settings\apks\settings_apk-debug.apk'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell cmd notification allow_listener io.appium.settings/.NLService'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell appops set io.appium.settings PROJECT_MEDIA allow'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;78m[SettingsApp][0m Starting Appium Settings app
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am start-activity -n io.appium.settings/.Settings -a android.intent.action.MAIN -c android.intent.category.LAUNCHER'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings'
+[38;5;86m[29206a86][0m[38;5;160m[Logcat][0m Starting logs capture with command: 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 logcat -v threadtime
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Forwarding UiAutomator2 Server port 6790 to local port 8200
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Forwarding system: 8200 to device: 6790
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 forward tcp:8200 tcp:6790'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m UIA2Proxy options: {"server":"127.0.0.1","port":8200,"keepAlive":true,"scheme":"http","base":"","reqBasePath":"","sessionId":null,"timeout":240000}
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting package info for 'io.appium.uiautomator2.server'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys package io.appium.uiautomator2.server'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting install status for io.appium.uiautomator2.server.test
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m No app capability. Assuming it is already on the device
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell cmd package list packages'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m 'io.appium.uiautomator2.server.test' is installed
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reading package manifest: ''C:\Users\User\AppData\Local\Android\Sdk\build-tools\36.1.0-rc1\aapt2.exe' dump badging 'C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.1.2.apk''
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m The version name of the installed 'io.appium.uiautomator2.server' is greater or equal to the application version name ('9.1.2' >= '9.1.2')
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Server packages status: [{"installState":"sameVersionInstalled","appPath":"C:\\Users\\User\\.appium\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-v9.1.2.apk","appId":"io.appium.uiautomator2.server"},{"installState":"sameVersionInstalled","appPath":"C:\\Users\\User\\.appium\\node_modules\\appium-uiautomator2-driver\\node_modules\\appium-uiautomator2-server\\apks\\appium-uiautomator2-server-debug-androidTest.apk","appId":"io.appium.uiautomator2.server.test"}]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Server packages are not going to be (re)installed
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 30000ms for services to be available
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell pm list instrumentation'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Instrumentation target 'io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner' is available
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Got the following command chunks to execute: [["dumpsys","deviceidle","whitelist","+io.appium.settings",";","dumpsys","deviceidle","whitelist","+io.appium.uiautomator2.server",";","dumpsys","deviceidle","whitelist","+io.appium.uiautomator2.server.test",";"]]
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys deviceidle whitelist +io.appium.settings ; dumpsys deviceidle whitelist +io.appium.uiautomator2.server ; dumpsys deviceidle whitelist +io.appium.uiautomator2.server.test ;'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Performing shallow cleanup of automation leftovers
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m No obsolete sessions have been detected (socket hang up)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am force-stop io.appium.uiautomator2.server'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am force-stop io.appium.uiautomator2.server.test'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Starting UIAutomator2 server 9.1.2
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Using UIAutomator2 server from 'C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-v9.1.2.apk' and test from 'C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\node_modules\appium-uiautomator2-server\apks\appium-uiautomator2-server-debug-androidTest.apk'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 30000ms for UiAutomator2 to be online...
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Creating ADB subprocess with args: ["-P","5037","-s","emulator-5554","shell","am","instrument","-w","-e","disableAnalytics","true","io.appium.uiautomator2.server.test/androidx.test.runner.AndroidJUnitRunner"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m [Instrumentation] 
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m socket hang up
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/status' to command name 'getStatus'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /status] to [GET http://127.0.0.1:8200/status] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"None","value":{"build":{"version":"9.1.2","versionCode":229},"message":"UiAutomator2 Server is ready to accept commands","ready":true}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m The initialization of the instrumentation process took 7348ms
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/session' to command name 'createSession'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /session] to [POST http://127.0.0.1:8200/session] with body: {"capabilities":{"firstMatch":[{"platformName":"ANDROID","appPackage":"com.acoe.logistics_app","noReset":true,"deviceName":"emulator-5554","appActivity":"com.acoe.logistics_app.MainActivity","automationName":"UiAutomator2","forceAppLaunch":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"ANDROID","appPackage":"com.acoe.logistics_app","noReset":true,"deviceName":"emulator-5554","appActivity":"com.acoe.logistics_app.MainActivity","automationName":"UiAutomator2","forceAppLaunch":true},"deviceUDID":"emulator-5554"}],"alwaysMatch":{}}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"capabilities":{"firstMatch":[{"platformName":"ANDROID","appPackage":"com.acoe.logistics_app","noReset":true,"deviceName":"emulator-5554","appActivity":"com.acoe.logistics_app.MainActivity","automationName":"UiAutomator2","forceAppLaunch":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"ANDROID","appPackage":"com.acoe.logistics_app","noReset":true,"deviceName":"emulator-5554","appActivity":"com.acoe.logistics_app.MainActivity","automationName":"UiAutomator2","forceAppLaunch":true},"deviceUDID":"emulator-5554"}],"alwaysMatch":{}},"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Determined the downstream protocol as 'W3C'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /appium/device/pixel_ratio] to [GET http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/appium/device/pixel_ratio] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /appium/device/system_bars] to [GET http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/appium/device/system_bars] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /window/current/size] to [GET http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/window/current/size] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /appium/device/info] to [GET http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/appium/device/info] with no body
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys window'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys power'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"height":2424,"width":1080}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"statusBar":137}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":2.625}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"androidId":"f543d4fc7e292444","apiVersion":"36","bluetooth":{"state":"ON"},"brand":"google","carrierName":"T-Mobile","displayDensity":420,"locale":"en_US","manufacturer":"Google","model":"sdk_gphone64_x86_64","networks":[{"capabilities":{"SSID":null,"linkDownBandwidthKbps":30000,"linkUpstreamBandwidthKbps":12000,"networkCapabilities":"NET_CAPABILITY_NOT_METERED,NET_CAPABILITY_INTERNET,NET_CAPABILITY_NOT_RESTRICTED,NET_CAPABILITY_TRUSTED,NET_CAPABILITY_NOT_VPN,NET_CAPABILITY_VALIDATED,NET_CAPABILITY_NOT_ROAMING,NET_CAPABILITY_FOREGROUND,NET_CAPABILITY_NOT_CONGESTED,NET_CAPABILITY_NOT_SUSPENDED","signalStrength":-50,"transportTypes":"TRANSPORT_WIFI"},"detailedState":"CONNECTED","extraInfo":"","isAvailable":true,"isConnected":true,"isFailover":false,"isRoaming":false,"state":"CONNECTED","subtype":-1,"subtypeName":"","type":1,"typeName":"WIFI"},{"capabilities":{"SSID":null,"linkDownBandwidthKbps":145000,"linkUpstreamBandwidthKbps":60000,"networkCapa...
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Screen already unlocked, doing nothing
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Starting 'com.acoe.logistics_app/com.acoe.logistics_app.MainActivity' and waiting for 'com.acoe.logistics_app/com.acoe.logistics_app.MainActivity'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am start-activity -W -n com.acoe.logistics_app/com.acoe.logistics_app.MainActivity -S -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -f 0x10200000'
+[38;5;86m[29206a86][0m[38;5;48m[AppiumDriver@712f][0m New AndroidUiautomator2Driver session created successfully, session 29206a86-24d4-48bb-8f24-11b42dbe09f2 added to master session list
+[38;5;86m[29206a86][0m[38;5;48m[AppiumDriver@712f][0m Event 'newSessionStarted' logged at 1763275923167 (12:22:03 GMT+0530 (India Standard Time))
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Cached the protocol value 'W3C' for the new session 29206a86-24d4-48bb-8f24-11b42dbe09f2
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.createSession() result: {"capabilities":{"platformName":"ANDROID","appPackage":"com.acoe.logistics_app","noReset":true,"deviceName":"emulator-5554","appActivity":"com.acoe.logistics_app.MainActivity","automationName":"UiAutomator2","forceAppLaunch":true,"platform":"LINUX","webStorageEnabled":false,"takesScreenshot":true,"javascriptEnabled":true,"databaseEnabled":false,"networkConnectionEnabled":true,"locationContextEnabled":false,"warnings":{},"desired":{"platformName":"ANDROID","appPackage":"com.acoe.logistics_app","noReset":true,"deviceName":"emulator-5554","appActivity":"com.acoe.logistics_app.MainActivity","automationName":"UiAutomator2","forceAppLaunch":true},"deviceUDID":"emulator-5554","pixelRatio":"2.625","statBarHeight":137,"viewportRect":{"left":0,"top":137,"width":1080,"height":2287},"deviceApiLevel":36,"platformVersion":"16","deviceManufacturer":"Google","deviceModel":"sdk_gphone64_x86_64","deviceScreenSize":"1080x2424","deviceScreenDensity":420}}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session [39m[32m200[39m [90m24879 ms - 1010[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/timeouts[39m [90m{"implicit":20000}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.timeouts() with args: [null,null,null,null,20000,"29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m W3C timeout argument: {"implicit":20000}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Set implicit wait to 20000ms
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.timeouts() result: null
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/timeouts [39m[32m200[39m [90m5 ms - 14[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element[39m [90m{"value":"com.acoe.logistics_app:id/usernameEditText","using":"id"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.findElement() with args: ["id","com.acoe.logistics_app:id/usernameEditText","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 20000 ms for condition
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element' to command name 'findElement'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element] with body: {"strategy":"id","selector":"com.acoe.logistics_app:id/usernameEditText","context":"","multiple":false}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"ELEMENT":"00000000-0000-000a-ffff-ffff00000007","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000a-ffff-ffff00000007"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000a-ffff-ffff00000007","ELEMENT":"00000000-0000-000a-ffff-ffff00000007"}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element [39m[32m200[39m [90m1033 ms - 137[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000a-ffff-ffff00000007/value[39m [90m{"text":"rmgyantra","value":["r","m","g","y","a","n","t","r","a"],"id":"00000000-0000-000a-ffff-ffff00000007"}[39m
+[38;5;86m[29206a86][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: value
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.setValue() with args: ["rmgyantra","00000000-0000-000a-ffff-ffff00000007","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element/00000000-0000-000a-ffff-ffff00000007/value' to command name 'setValue'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Added 'value' property to 'setValue' request body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element/00000000-0000-000a-ffff-ffff00000007/value] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element/00000000-0000-000a-ffff-ffff00000007/value] with body: {"elementId":"00000000-0000-000a-ffff-ffff00000007","text":"rmgyantra","replace":false,"value":["r","m","g","y","a","n","t","r","a"]}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":null}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.setValue() result: null
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000a-ffff-ffff00000007/value [39m[32m200[39m [90m392 ms - 14[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element[39m [90m{"value":"com.acoe.logistics_app:id/passwordEditText","using":"id"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.findElement() with args: ["id","com.acoe.logistics_app:id/passwordEditText","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 20000 ms for condition
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element' to command name 'findElement'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element] with body: {"strategy":"id","selector":"com.acoe.logistics_app:id/passwordEditText","context":"","multiple":false}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"ELEMENT":"00000000-0000-000a-ffff-ffff00000008","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000a-ffff-ffff00000008"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000a-ffff-ffff00000008","ELEMENT":"00000000-0000-000a-ffff-ffff00000008"}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element [39m[32m200[39m [90m114 ms - 137[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000a-ffff-ffff00000008/value[39m [90m{"text":"rmgy@9999","value":["r","m","g","y","@","9","9","9","9"],"id":"00000000-0000-000a-ffff-ffff00000008"}[39m
+[38;5;86m[29206a86][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: value
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.setValue() with args: ["rmgy@9999","00000000-0000-000a-ffff-ffff00000008","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element/00000000-0000-000a-ffff-ffff00000008/value' to command name 'setValue'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Added 'value' property to 'setValue' request body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element/00000000-0000-000a-ffff-ffff00000008/value] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element/00000000-0000-000a-ffff-ffff00000008/value] with body: {"elementId":"00000000-0000-000a-ffff-ffff00000008","text":"rmgy@9999","replace":false,"value":["r","m","g","y","@","9","9","9","9"]}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":null}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.setValue() result: null
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000a-ffff-ffff00000008/value [39m[32m200[39m [90m594 ms - 14[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element[39m [90m{"value":"com.acoe.logistics_app:id/loginButton","using":"id"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.findElement() with args: ["id","com.acoe.logistics_app:id/loginButton","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 20000 ms for condition
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element' to command name 'findElement'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element] with body: {"strategy":"id","selector":"com.acoe.logistics_app:id/loginButton","context":"","multiple":false}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"ELEMENT":"00000000-0000-000a-ffff-ffff0000000a","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000a-ffff-ffff0000000a"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000a-ffff-ffff0000000a","ELEMENT":"00000000-0000-000a-ffff-ffff0000000a"}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element [39m[32m200[39m [90m169 ms - 137[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000a-ffff-ffff0000000a/click[39m [90m{"id":"00000000-0000-000a-ffff-ffff0000000a"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.click() with args: ["00000000-0000-000a-ffff-ffff0000000a","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element/00000000-0000-000a-ffff-ffff0000000a/click' to command name 'click'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element/00000000-0000-000a-ffff-ffff0000000a/click] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element/00000000-0000-000a-ffff-ffff0000000a/click] with body: {"element":"00000000-0000-000a-ffff-ffff0000000a"}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":null}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.click() result: null
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000a-ffff-ffff0000000a/click [39m[32m200[39m [90m299 ms - 14[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element[39m [90m{"value":"//android.widget.TextView[contains(@class,\"android.widget.TextView\") and normalize-space(@text)=\"LogiTrack\"]","using":"xpath"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.findElement() with args: ["xpath","//android.widget.TextView[contains(@class,\"android.widget.TextView\") and normalize-space(@text)=\"LogiTrack\"]","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 20000 ms for condition
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element' to command name 'findElement'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element] with body: {"strategy":"xpath","selector":"//android.widget.TextView[contains(@class,\"android.widget.TextView\") and normalize-space(@text)=\"LogiTrack\"]","context":"","multiple":false}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"ELEMENT":"00000000-0000-000b-ffff-ffff0000001e","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000b-ffff-ffff0000001e"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000b-ffff-ffff0000001e","ELEMENT":"00000000-0000-000b-ffff-ffff0000001e"}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element [39m[32m200[39m [90m4405 ms - 137[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff0000001e/displayed[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.elementDisplayed() with args: ["00000000-0000-000b-ffff-ffff0000001e","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element/00000000-0000-000b-ffff-ffff0000001e/attribute/displayed' to command name 'getAttribute'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /element/00000000-0000-000b-ffff-ffff0000001e/attribute/displayed] to [GET http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element/00000000-0000-000b-ffff-ffff0000001e/attribute/displayed] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":"true"}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.elementDisplayed() result: true
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- GET /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff0000001e/displayed [39m[32m200[39m [90m117 ms - 14[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element[39m [90m{"value":"com.acoe.logistics_app:id/searchInput","using":"id"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.findElement() with args: ["id","com.acoe.logistics_app:id/searchInput","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 20000 ms for condition
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element' to command name 'findElement'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element] with body: {"strategy":"id","selector":"com.acoe.logistics_app:id/searchInput","context":"","multiple":false}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"ELEMENT":"00000000-0000-000b-ffff-ffff00000016","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000b-ffff-ffff00000016"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000b-ffff-ffff00000016","ELEMENT":"00000000-0000-000b-ffff-ffff00000016"}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element [39m[32m200[39m [90m70 ms - 137[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff00000016/value[39m [90m{"text":"INVOICE_00017","value":["I","N","V","O","I","C","E","_","0","0","0","1","7"],"id":"00000000-0000-000b-ffff-ffff00000016"}[39m
+[38;5;86m[29206a86][0m[38;5;123m[BaseDriver][0m The following arguments are not known and will be ignored: value
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.setValue() with args: ["INVOICE_00017","00000000-0000-000b-ffff-ffff00000016","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element/00000000-0000-000b-ffff-ffff00000016/value' to command name 'setValue'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Added 'value' property to 'setValue' request body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element/00000000-0000-000b-ffff-ffff00000016/value] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element/00000000-0000-000b-ffff-ffff00000016/value] with body: {"elementId":"00000000-0000-000b-ffff-ffff00000016","text":"INVOICE_00017","replace":false,"value":["I","N","V","O","I","C","E","_","0","0","0","1","7"]}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":null}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.setValue() result: null
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff00000016/value [39m[32m200[39m [90m765 ms - 14[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element[39m [90m{"value":"com.acoe.logistics_app:id/invoice_id","using":"id"}[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Calling AppiumDriver.findElement() with args: ["id","com.acoe.logistics_app:id/invoice_id","29206a86-24d4-48bb-8f24-11b42dbe09f2"]
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Valid locator strategies for this request: xpath, id, class name, accessibility id, css selector, -android uiautomator
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Waiting up to 20000 ms for condition
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/element' to command name 'findElement'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [POST /element] to [POST http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element] with body: {"strategy":"id","selector":"com.acoe.logistics_app:id/invoice_id","context":"","multiple":false}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":{"ELEMENT":"00000000-0000-000b-ffff-ffff000001ad","element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000b-ffff-ffff000001ad"}}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Responding to client with driver.findElement() result: {"element-6066-11e4-a52e-4f735466cecf":"00000000-0000-000b-ffff-ffff000001ad","ELEMENT":"00000000-0000-000b-ffff-ffff000001ad"}
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- POST /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element [39m[32m200[39m [90m123 ms - 137[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff000001ad/text[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Driver proxy active, passing request on via HTTP proxy
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Matched '/session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff000001ad/text' to command name 'getText'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Proxying [GET /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff000001ad/text] to [GET http://127.0.0.1:8200/session/b2517fda-d9dd-4950-b1ab-4e5ddc3cb389/element/00000000-0000-000b-ffff-ffff000001ad/text] with no body
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Got response with status 200: {"sessionId":"b2517fda-d9dd-4950-b1ab-4e5ddc3cb389","value":"INVOICE_00017"}
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Replacing sessionId b2517fda-d9dd-4950-b1ab-4e5ddc3cb389 with 29206a86-24d4-48bb-8f24-11b42dbe09f2
+[38;5;86m[29206a86][0m[38;5;86m[HTTP][0m [37m<-- GET /session/29206a86-24d4-48bb-8f24-11b42dbe09f2/element/00000000-0000-000b-ffff-ffff000001ad/text [39m[32m200[39m [90m39 ms - 25[39m [90m[39m
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m [Instrumentation] io.appium.uiautomator2.server.test.AppiumUiAutomator2Server:
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m [Instrumentation] The process has exited with code 255, signal null
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Shutting down because we waited 60 seconds for a command
+[38;5;86m[29206a86][0m[38;5;48m[AppiumDriver@712f][0m Ending session, cause was 'New Command Timeout of 60 seconds expired. Try customizing the timeout using the 'newCommandTimeout' desired capability'
+[38;5;86m[29206a86][0m[38;5;48m[AppiumDriver@712f][0m Removing session '29206a86-24d4-48bb-8f24-11b42dbe09f2' from our master session list
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Deleting UiAutomator2 session
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Deleting UiAutomator2 server session
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Did not get the confirmation of UiAutomator2 server session deletion. Original error: 'DELETE /' cannot be proxied to UiAutomator2 server because the instrumentation process is not running (probably crashed). Check the server log and/or the logcat output for more details
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting IDs of all 'io.appium.uiautomator2.server' processes
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell ps --help'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Error: Error executing adbExec. Original error: 'Command ''C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe' -P 5037 -s emulator-5554 shell ps --help' exited with code 1'; Command output: adb.exe: device 'emulator-5554' not found
+
+    at ChildProcess.<anonymous> (C:\Users\User\.appium\node_modules\appium-uiautomator2-driver\node_modules\teen_process\lib\exec.js:110:19)
+    at ChildProcess.emit (node:events:508:28)
+    at maybeClose (node:internal/child_process:1101:16)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:305:5)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell ps'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am force-stop io.appium.uiautomator2.server'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell am force-stop io.appium.uiautomator2.server.test'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell dumpsys activity services io.appium.settings/.recorder.RecorderService'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Removing forwarded port socket connection: 8200 
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 forward --remove tcp:8200'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Error sending command, reconnecting device and retrying: forward,--remove,tcp:8200
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Trying to find connected Android devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Getting connected devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m No connected devices have been detected
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Could not find online devices
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Reconnecting adb (target offline)
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 reconnect offline'
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Unable to remove system port forward: Could not find a connected Android device in 20000ms
+[38;5;86m[29206a86][0m[38;5;-107m[AndroidUiautomator2Driver@a70b][0m Restoring hidden api policy to the device default configuration
+[38;5;86m[29206a86][0m[38;5;229m[ADB][0m Running 'C:\Users\User\AppData\Local\Android\Sdk\platform-tools\adb.exe -P 5037 -s emulator-5554 shell 'settings delete global hidden_api_policy_pre_p_apps;settings delete global hidden_api_policy_p_apps;settings delete global hidden_api_policy''
